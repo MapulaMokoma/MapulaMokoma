@@ -24,7 +24,7 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 - 📊 Interested in Data Science, Data Analytics and Business Intelligence.
 - 🐍 Developing programming skills in Python and SQL.
 - 📈 Exploring data visualisation, reporting and dashboard development using Microsoft Power BI.
-- 🤖 Learning Machine Learning, predictive analytics and Artificial Intelligence.
+- 🤖 Machine Learning, predictive analytics and Artificial Intelligence.
 - 🔍 Interested in data-driven problem-solving, statistical analysis and research.
 - 🫀 Cardiovascular Perfusionist with professional experience in cardiothoracic surgery.
 - 📚 Building practical projects and continuously expanding my technical skills.
