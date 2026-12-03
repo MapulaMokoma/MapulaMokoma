@@ -143,7 +143,7 @@ Developing interactive dashboards and data visualisation to transform data into 
 - Exploratory Data Analysis (EDA)
 - Statistical analysis
 - Microsoft Power BI and dashboard development
-- Machine Learning
+- Machine Learning foundamentals
 
 ---
 
@@ -152,14 +152,14 @@ Developing interactive dashboards and data visualisation to transform data into 
 - Junior Data Scientist
 - Junior Data Analyst
 - Healthcare Data Analyst
-- Junior Machine Learning Analyst
+- Junior Machine Learning Engineer
 - Business Intelligence Analyst
 
 ---
 
 ## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/mapula-mokoma-4a786b161
+-  [LinkedIn](https://www.linkedin.com/in/mapula-mokoma-4a786b161)
 
 ---
 
