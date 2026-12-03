@@ -64,15 +64,74 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 ---
 
 ## 📂 Featured Projects
+<details>
+<summary><strong>📊 Student Performance Analysis</strong> | Python | Pandas | Matplotlib | Seaborn</summary>
 
-### 1. Student Performance Analysis
-Data analysis project exploring student performance using Python, Pandas and data visualisation.
+### Project Overview
 
-### 2. Healthcare Data Science
+Exploratory Data Analysis (EDA) of 1,000 student records to investigate academic performance in mathematics, reading and writing.
+
+### Objective
+
+Identify patterns and relationships between student examination scores and selected demographic and educational factors.
+
+### Tools & Technologies
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+### Methodology
+
+- Data loading and inspection
+- Data quality and missing-value analysis
+- Descriptive statistics
+- Feature engineering
+- Exploratory Data Analysis (EDA)
+- Group comparisons
+- Correlation analysis
+- Data visualisation
+
+### Key Findings
+
+- Students who completed test preparation had higher average scores.
+- Reading and writing scores showed a strong positive correlation (0.95).
+- Academic performance varied across parental education and lunch categories.
+- Group differences represent associations, not causal relationships.
+
+### Project Repository
+
+[View Student Performance Analysis](https://github.com/MapulaMokoma/student-performance-analysis)
+
+**Status:** Completed
+</details>
+
+---
+
+## 🚧 Project in Progress
+
+<details>
+<summary>❤️ Healthcare Data Science | Python | Pandas | Healthcare Analytics</summary>
+  
+### Project Overview
+  
 Exploring applications of data analysis and machine learning in healthcare.
 
-### 3. Power BI Dashboard Projects
-Developing interactive dashboards and visual report to transform data into meaningful insights.
+**Status:** In Progress
+</details>
+
+<details>
+  
+<summary> 📈 Power BI Dashboard Projects | Power BI | Data Visualisation | Report</summary>
+  
+ ### Project Overview
+  
+Developing interactive dashboards and data visualisation to transform data into meaningful insights.
+
+**Status:** In Progress
+</details>
 
 ---
 
