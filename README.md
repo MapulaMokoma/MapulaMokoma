@@ -4,43 +4,50 @@
 
 Welcome to my GitHub profile!
 
-I am a healthcare professional with a background in Cardiovascular Perfusion and Public Health, currently developing dashboards and visual reports to transform data into meaningful insights.
+A developing Data Science and Analytics professional with a strong foundation in clinical practice, analytical thinking and problem-solving.
 
-My goal is to combine clinical knowledge, analytical thinking and technology to solve real-world problems.
+I am passionate about using technology, programming and analytical thinking to solve real-world problems, uncover patterns and transform data into meaningful insights.
+
+My focus is on developing practical skills in Python, SQL, Power BI and Machine Learning through hands-on projects and continuous learning.--
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🫀 Cardiovascular Perfusionist with clinical experience in cardiothoracic surgery.
-- 📊 Interested in Healthcare Data Science and Public Health Analytics.
-- 🐍 Developing programming skills with Python and SQL.
-- 📈 Microsoft Power BI for Data Visualisation and Business Intelligence.
-- 🤖 Exploring Machine Learning and Artificial Intelligence.
-- 🔬 Interested in clinical research and evidence-based healthcare.
-- 📚 Building practical Data Science projects and documenting my learning journey.
+- 📊 Interested in Data Science, Data Analytics and Business Intelligence.
+- 🐍 Developing programming skills in Python and SQL.
+- 📈 Exploring data visualisation, reporting and dashboard development using Microsoft Power BI.
+- 🤖 Learning Machine Learning, predictive analytics and Artificial Intelligence.
+- 🔍 Interested in data-driven problem-solving, statistical analysis and research.
+- 🫀 Cardiovascular Perfusionist with professional experience in cardiothoracic surgery.
+- 📚 Building practical projects and continuously expanding my technical skills.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming**
+### Programming
 - Python
 - SQL
 
-**Data Analysis and Visualisation**
+### Data Analysis & Manipulation
 - Pandas
 - NumPy
+- Data Cleaning
+- Exploratory Data analysis (EDA)
+- Statistical Analysis
+
+### Data Visualization
 - Matplotlib
 - Seaborn
 
-**Business Intelligence**
+### Business Intelligence
 - Microsoft Power BI
-- Power BI Dashnoards
-- Data Visualisation
+- Dashboards Development
 - Data Reporting
 
-**Development Tools**
+### Development Tools
+- Visual Studio Code (VS Code)
 - Jupyter Notebook
 - Git
 - GitHub
