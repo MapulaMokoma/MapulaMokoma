@@ -50,7 +50,7 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 
 ### Business Intelligence
 - Microsoft Power BI
-- Dashboards Development
+- Dashboard Development
 - Data Reporting
 
 ### Development Tools
