@@ -1,4 +1,4 @@
-# Hi, I'm Mapula Mokoma 👋
+# Hi, I'm Mapula Mokoma 
 
 ### Aspiring Data Scientist | Cardiovascular Perfusionist | Public Health Professional
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -113,7 +113,7 @@ Identify patterns and relationships between student examination scores and selec
 ## 🚧 Project in Progress
 
 <details>
-<summary>❤️ Healthcare Data Science | Python | Pandas | Healthcare Analytics</summary>
+<summary><strong>❤️ Healthcare Data Science</strong> | Python | Pandas | Healthcare Analytics</summary>
   
 ### Project Overview
   
@@ -124,7 +124,7 @@ Exploring applications of data analysis and machine learning in healthcare.
 
 <details>
   
-<summary> 📈 Power BI Dashboard Projects | Power BI | Data Visualisation | Report</summary>
+<summary><strong> 📈 Power BI Dashboard Project</strong> | Power BI | Data Visualisation | Report</summary>
   
  ### Project Overview
   
