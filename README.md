@@ -13,7 +13,7 @@ Welcome to my GitHub profile!
 
 A developing Data Science and Analytics professional with a strong foundation in clinical practice, analytical thinking and problem-solving.
 
-I am passionate about using technology, programming and analytical thinking to solve real-world problems, uncover patterns and transform data into meaningful insights.
+I am passionate about using technology, programming and analytical thinking to solve real-world problems, uncovering patterns and transforming data into meaningful insights.
 
 My focus is on developing practical skills in Python, SQL, Power BI and Machine Learning through hands-on projects and continuous learning.
 
