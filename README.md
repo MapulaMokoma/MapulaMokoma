@@ -66,6 +66,38 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 ## 📂 Featured Projects
 <details>
 <summary><strong>📊 Student Performance Analysis</strong> | Python | Pandas | Matplotlib | Seaborn</summary>
+  
+<details>
+<summary><strong>🧮 Python CLI Calculator</strong> | Python | Modular Design | Exception Handling</summary>
+
+### Project Overview
+
+Command-line calculator application built in Python to perform core arithmetic operations with clean modular architecture and defensive input validation.
+
+### Objective
+
+Design a reliable, user-friendly terminal utility demonstrating structured Python functions, dictionary-based operation dispatch, and graceful error handling.
+
+### Tools & Technologies
+
+- Python 3
+- Visual Studio Code (VS Code)
+- Git & GitHub
+
+### Key Features
+
+- Modular, type-annotated functions for addition, subtraction, multiplication, division, exponentiation, and modulus
+- Dictionary-based operation routing for clean, scalable control flow
+- Interactive continuous loop with clear menu prompts and formatted numeric output
+- Comprehensive exception handling for non-numeric inputs (`ValueError`) and division/modulus by zero (`ZeroDivisionError`)
+
+### Project Repository
+
+[View Python CLI Calculator](https://github.com/MapulaMokoma/python-calculator)
+
+**Status:** Completed
+</details>
+
 
 ### Project Overview
 
@@ -108,13 +140,38 @@ Identify patterns and relationships between student examination scores and selec
 **Status:** Completed
 </details>
 
----
+<details>
+  <summary><strong>🧮Python Command-Line Interface (CLI) Calculator </strong> | Python | Modular Design | Exceptional Handling</summary>  
+
+### Project Overview
+Command-line calcumator application built in Python to perform core arithmetic operation with clean modular architecture and defensive input validation.
+
+### Objective
+Design a reliable, user-friendly terminal utility demonstrating structured Python functions, dictionary based operation dispatch, and graceful error handling.
+
+### Tools & Technologies
+- Python 3
+- Visual Studio Code (VS Code)
+- Git & GitHub
+
+### Key Features
+- Modular, type-annotated functions for addition, subtraction, multiplication, division, exponentiation, and modulus
+- Interactive continuous loop with clear manu prompts and formatted numeric output
+- Comprehensive exception handling for non-numeric inputs(`ValueError`) and division/modulus  by zero (`ZeroDivisionError`)
+
+### Project Repository
+[View Python CLI Calculator](https://github.com/MapulaMokoma/python-calculator)
+
+**Status:** Completed
+</details>
+
 
 ## 🚧 Project in Progress
 
 <details>
 <summary><strong>❤️ Healthcare Data Science</strong> | Python | Pandas | Healthcare Analytics</summary>
-  
+</details>  
+
 ### Project Overview
   
 Exploring applications of data analysis and machine learning in healthcare.
