@@ -65,39 +65,7 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 
 ## Featured Projects
 <details>
-<summary><strong> Student Performance Analysis</strong> | Python | Pandas | Matplotlib | Seaborn</summary>
-  
-<details>
-<summary><strong> Python CLI Calculator</strong> | Python | Modular Design | Exception Handling</summary>
-
-### Project Overview
-
-Command-line calculator application built in Python to perform core arithmetic operations with clean modular architecture and defensive input validation.
-
-### Objective
-
-Design a reliable, user-friendly terminal utility demonstrating structured Python functions, dictionary-based operation dispatch, and graceful error handling.
-
-### Tools & Technologies
-
-- Python 3
-- Visual Studio Code (VS Code)
-- Git & GitHub
-
-### Key Features
-
-- Modular, type-annotated functions for addition, subtraction, multiplication, division, exponentiation, and modulus
-- Dictionary-based operation routing for clean, scalable control flow
-- Interactive continuous loop with clear menu prompts and formatted numeric output
-- Comprehensive exception handling for non-numeric inputs (`ValueError`) and division/modulus by zero (`ZeroDivisionError`)
-
-### Project Repository
-
-[View Python CLI Calculator](https://github.com/MapulaMokoma/python-calculator)
-
-**Status:** Completed
-</details>
-
+<summary><strong><a href="https://github.com/MapulaMapula/student-performance-analysis">Student Performance Analysis</a></strong> | Python | Pandas | Matplotlib | Seaborn</summary>
 
 ### Project Overview
 
@@ -110,9 +78,9 @@ Identify patterns and relationships between student examination scores and selec
 ### Tools & Technologies
 
 - Python
-- Pandas
+- pandas
 - Matplotlib
-- Seaborn
+- seaborn
 - Jupyter Notebook
 
 ### Methodology
@@ -141,10 +109,10 @@ Identify patterns and relationships between student examination scores and selec
 </details>
 
 <details>
-  <summary><strong>Python Command-Line Interface (CLI) Calculator </strong> | Python | Modular Design | Exceptional Handling</summary>  
+<summary><strong><a href="https://github.com/MapulaMokoma/python-calculator">Python Command-Line Interface (CLI) Calculator</a></strong> | Python | Modular Design | Exception Handling</summary>  
 
 ### Project Overview
-Command-line calcumator application built in Python to perform core arithmetic operation with clean modular architecture and defensive input validation.
+Command-line calculator application built in Python to perform core arithmetic operations with clean modular architecture and defensive input validation.
 
 ### Objective
 Design a reliable, user-friendly terminal utility demonstrating structured Python functions, dictionary based operation dispatch, and graceful error handling.
@@ -165,15 +133,17 @@ Design a reliable, user-friendly terminal utility demonstrating structured Pytho
 **Status:** Completed
 </details>
 
-
 ## Project in Progress
 
 <details>
-<summary><strong> Healthcare Data Science</strong> | Python | Pandas | Healthcare Analytics</summary>
+<summary><b><a href="https://github.com/MapulaMokoma/Healthcare-Dataset">Healthcare Data Analysis</a></b> | Python | pandas | Matplotlib | seaborn</summary>
 
 ### Project Overview
-  
-Exploring applications of data analysis and machine learning in healthcare.
+Data cleaning and exploratory analysis of a 55,500-record synthetic hospital dataset, following the CRISP-DM lifecycle.
+
+**Completed:** data cleaning (534 duplicates and 106 invalid bills removed), feature engineering (length of stay), EDA with bar charts, boxplots, histogram and correlation heatmap.
+
+**Next:** Power BI dashboard and scikit-learn model to predict test results.
 
 **Status:** In Progress
 </details>
@@ -200,9 +170,7 @@ Developing interactive dashboards and data visualisation to transform data into 
 - Statistical analysis
 - Microsoft Power BI and dashboard development
 - Machine Learning foundamentals
-
 ---
-
 ## Career Interests
 
 - Junior Data Scientist
