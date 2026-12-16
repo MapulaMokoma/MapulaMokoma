@@ -65,7 +65,7 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 
 ## Featured Projects
 <details>
-<summary><strong><a href="https://github.com/MapulaMapula/student-performance-analysis">Student Performance Analysis</a></strong> | Python | Pandas | Matplotlib | Seaborn</summary>
+<summary><strong><a href="https://github.com/MapulaMokoma/student-performance-analysis">Student Performance Analysis</a></strong> | Python | Pandas | Matplotlib | Seaborn</summary>
 
 ### Project Overview
 
