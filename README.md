@@ -19,19 +19,19 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-- 📊 Interested in Data Science, Data Analytics and Business Intelligence.
-- 🐍 Developing programming skills in Python and SQL.
-- 📈 Exploring data visualisation, reporting and dashboard development using Microsoft Power BI.
-- 🤖 Machine Learning, predictive analytics and Artificial Intelligence.
-- 🔍 Interested in data-driven problem-solving, statistical analysis and research.
-- 🫀 Cardiovascular Perfusionist with professional experience in Cardiothoracic Surgery.
-- 📚 Building practical projects and continuously expanding my technical skills.
+- Interested in Data Science, Data Analytics and Business Intelligence.
+- Developing programming skills in Python and SQL.
+- Exploring data visualisation, reporting and dashboard development using Microsoft Power BI.
+- Machine Learning, predictive analytics and Artificial Intelligence.
+- Interested in data-driven problem-solving, statistical analysis and research.
+- Cardiovascular Perfusionist with professional experience in Cardiothoracic Surgery.
+- Building practical projects and continuously expanding my technical skills.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Programming
 - Python
@@ -63,12 +63,12 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 
 ---
 
-## 📂 Featured Projects
+## Featured Projects
 <details>
-<summary><strong>📊 Student Performance Analysis</strong> | Python | Pandas | Matplotlib | Seaborn</summary>
+<summary><strong> Student Performance Analysis</strong> | Python | Pandas | Matplotlib | Seaborn</summary>
   
 <details>
-<summary><strong>🧮 Python CLI Calculator</strong> | Python | Modular Design | Exception Handling</summary>
+<summary><strong> Python CLI Calculator</strong> | Python | Modular Design | Exception Handling</summary>
 
 ### Project Overview
 
@@ -141,7 +141,7 @@ Identify patterns and relationships between student examination scores and selec
 </details>
 
 <details>
-  <summary><strong>🧮Python Command-Line Interface (CLI) Calculator </strong> | Python | Modular Design | Exceptional Handling</summary>  
+  <summary><strong>Python Command-Line Interface (CLI) Calculator </strong> | Python | Modular Design | Exceptional Handling</summary>  
 
 ### Project Overview
 Command-line calcumator application built in Python to perform core arithmetic operation with clean modular architecture and defensive input validation.
@@ -166,11 +166,10 @@ Design a reliable, user-friendly terminal utility demonstrating structured Pytho
 </details>
 
 
-## 🚧 Project in Progress
+## Project in Progress
 
 <details>
-<summary><strong>❤️ Healthcare Data Science</strong> | Python | Pandas | Healthcare Analytics</summary>
-</details>  
+<summary><strong> Healthcare Data Science</strong> | Python | Pandas | Healthcare Analytics</summary>
 
 ### Project Overview
   
@@ -181,7 +180,7 @@ Exploring applications of data analysis and machine learning in healthcare.
 
 <details>
   
-<summary><strong> 📈 Power BI Dashboard Project</strong> | Power BI | Data Visualisation | Report</summary>
+<summary><strong> Power BI Dashboard Project</strong> | Power BI | Data Visualisation | Report</summary>
   
  ### Project Overview
   
@@ -192,7 +191,7 @@ Developing interactive dashboards and data visualisation to transform data into 
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Python programming
 - SQL and database management
@@ -204,7 +203,7 @@ Developing interactive dashboards and data visualisation to transform data into 
 
 ---
 
-## 🎯 Career Interests
+## Career Interests
 
 - Junior Data Scientist
 - Junior Data Analyst
@@ -214,10 +213,10 @@ Developing interactive dashboards and data visualisation to transform data into 
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 -  [LinkedIn](https://www.linkedin.com/in/mapula-mokoma-4a786b161)
 
 ---
 
-⭐ Thank you for visiting my GitHub profile!
+Thank you for visiting my GitHub profile!
