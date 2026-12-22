@@ -65,7 +65,7 @@ My focus is on developing practical skills in Python, SQL, Power BI and Machine 
 
 ## Featured Projects
 <details>
-<summary><strong><a href="https://github.com/MapulaMokoma/student-performance-analysis">Student Performance Analysis</a></strong> | Python | Pandas | Matplotlib | Seaborn</summary>
+<summary><strong><a href="https://github.com/MapulaMokoma/student-performance-analysis">Student Performance Analysis</a></strong> | Python | pandas | Matplotlib | seaborn</summary>
 
 ### Project Overview
 
@@ -109,6 +109,19 @@ Identify patterns and relationships between student examination scores and selec
 </details>
 
 <details>
+<summary><b><a href="https://github.com/MapulaMokoma/Healthcare-Dataset">Healthcare Data Analysis</a></b> | Python | pandas | Matplotlib | seaborn</summary>
+
+### Project Overview
+Data cleaning and exploratory analysis of a 55,500-record synthetic hospital dataset, following the CRISP-DM lifecycle.
+
+**Completed:** data cleaning (534 duplicates and 106 invalid bills removed), feature engineering (length of stay), EDA with bar charts, boxplots, histogram and correlation heatmap.
+
+**Next:** Power BI dashboard and scikit-learn model to predict test results.
+
+**Status:** EDA Completed.
+</details>
+
+<details>
 <summary><strong><a href="https://github.com/MapulaMokoma/python-calculator">Python Command-Line Interface (CLI) Calculator</a></strong> | Python | Modular Design | Exception Handling</summary>  
 
 ### Project Overview
@@ -134,19 +147,6 @@ Design a reliable, user-friendly terminal utility demonstrating structured Pytho
 </details>
 
 ## Project in Progress
-
-<details>
-<summary><b><a href="https://github.com/MapulaMokoma/Healthcare-Dataset">Healthcare Data Analysis</a></b> | Python | pandas | Matplotlib | seaborn</summary>
-
-### Project Overview
-Data cleaning and exploratory analysis of a 55,500-record synthetic hospital dataset, following the CRISP-DM lifecycle.
-
-**Completed:** data cleaning (534 duplicates and 106 invalid bills removed), feature engineering (length of stay), EDA with bar charts, boxplots, histogram and correlation heatmap.
-
-**Next:** Power BI dashboard and scikit-learn model to predict test results.
-
-**Status:** In Progress
-</details>
 
 <details>
   
