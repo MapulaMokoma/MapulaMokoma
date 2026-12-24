@@ -112,7 +112,7 @@ Identify patterns and relationships between student examination scores and selec
 <summary><b><a href="https://github.com/MapulaMokoma/Healthcare-Dataset">Healthcare Data Analysis</a></b> | Python | pandas | Matplotlib | seaborn</summary>
 
 ### Project Overview
-Data cleaning and exploratory analysis of a 55,500-record synthetic hospital dataset, following the CRISP-DM lifecycle.
+Data cleaning and analysis of 55,500 synthetic hospital records in Python,following CRISP-DM.
 
 **Data Cleaning:** Found 4,956 repeat admissions that a standard duplicate check missed, which would have overstated bed-days and billing. Also removed 534 exact duplicates and 106 negative bills, leaving 49,904 clean records.
 
