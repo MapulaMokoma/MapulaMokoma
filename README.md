@@ -114,11 +114,17 @@ Identify patterns and relationships between student examination scores and selec
 ### Project Overview
 Data cleaning and exploratory analysis of a 55,500-record synthetic hospital dataset, following the CRISP-DM lifecycle.
 
-**Completed:** data cleaning (534 duplicates and 106 invalid bills removed), feature engineering (length of stay), EDA with bar charts, boxplots, histogram and correlation heatmap.
+**Data Cleaning:** Found 4,956 repeat admissions that a standard duplicate check missed, which would have overstated bed-days and billing. Also removed 534 exact duplicates and 106 negative bills, leaving 49,904 clean records.
 
-**Next:** Power BI dashboard and scikit-learn model to predict test results.
+**Analysis:** Answered 5 business questions on patient demand, condition burden, length of stay, insurer billing and admission trends, using bar charts, a boxplot, a heatmap and a line chart.
 
-**Status:** EDA Completed.
+**Key Finding:** Results were evenly spread, with no condition, insurer or admission type standing out, which reflects the synthetic data.
+
+**Next:** Power BI Dashboard and scikit-learn model to predict test results.
+
+[View Healthcare Data Analysis](https://github.com/MapulaMokoma/Healthcare-Dataset)
+
+**Status:** Analysis Completed.
 </details>
 
 <details>
