@@ -120,7 +120,7 @@ Data cleaning and analysis of 55,500 synthetic hospital records in Python, follo
 
 **Key Finding:** Results were evenly spread, with no condition, insurer or admission type standing out, which reflects the synthetic data.
 
-**Recommendation:** Check for hidden repeat admissions before reporting bed-days or billing, as they would have inflated admissions here by 10%.
+**Recommendation:** Check for hidden repeat admissions before reporting bed-days or billing, as they would have inflated admissions here by about 10%.
 
 **Next:** Power BI Dashboard and scikit-learn model to predict test results.
 
@@ -192,6 +192,7 @@ Developing interactive dashboards and data visualisation to transform data into 
 ## Connect With Me
 
 -  [LinkedIn](https://www.linkedin.com/in/mapula-mokoma-4a786b161)
+-  [Portfolio](https://mapulamokoma.github.io)
 
 ---
 
